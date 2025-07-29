@@ -1,0 +1,10 @@
+# Production Environment Configuration
+# Create a .env file on your VPS with these variables
+
+NODE_ENV=production
+PORT=3000
+DATABASE_URL=postgresql://second_support_user:your_secure_password_here@localhost:5432/second_support_db
+SESSION_SECRET=your_super_secure_session_secret_minimum_32_characters_long
+APP_NAME=Second Support Accounting
+COMPANY_NAME=VoM Company
+TRUST_PROXY=true
